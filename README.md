@@ -1,1 +1,1 @@
-# Simulador-de-Cin-tica-Qu-mica
+# Simulador de Cinética Química
