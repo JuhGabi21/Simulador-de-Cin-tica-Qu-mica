@@ -1,0 +1,1 @@
+# Simulador-de-Cin-tica-Qu-mica
